@@ -1,1 +1,2 @@
-[FanConnect_Wireframe.drawio.pdf](https://github.com/user-attachments/files/17809081/FanConnect_Wireframe.drawio.pdf)
+
+[FanConnect_Wireframe.drawio (2).pdf](https://github.com/user-attachments/files/17809105/FanConnect_Wireframe.drawio.2.pdf)
